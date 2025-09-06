@@ -1,0 +1,32 @@
+<div class="container my-5" >
+  <h2 class="text-center mb-4">Employee Profile</h2>
+
+  <div class="d-flex justify-content-center">
+    <div class="card shadow-lg" style="width: 24rem;">
+
+      <!-- Button -->
+      <div class="card-header text-center bg-primary text-white">
+        <button class="btn btn-light btn-sm fw-bold" (click)="loadRandomUser()">
+          Load Random Employee
+        </button>
+      </div>
+
+      <!-- Image -->
+      <img [src]="user.picture.large" class="card-img-top" alt="Employee photo">
+
+      <!-- Details -->
+      <div class="card-body">
+        <h5 class="card-title text-center fw-bold">
+          {{ user.name.title }} {{ user.name.first }} {{ user.name.last }}
+        </h5>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Gender:</strong> {{ user.gender }}</li>
+          <li class="list-group-item"><strong>Location:</strong> {{ user.location.city }}, {{ user.location.state }}, {{ user.location.country }}</li>
+          <li class="list-group-item"><strong>Email:</strong> {{ user.email }}</li>
+          <li class="list-group-item"><strong>Phone:</strong> {{ user.phone }}</li>
+          <li class="list-group-item"><strong>Age:</strong> {{ user.dob.age }}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
